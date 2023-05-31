@@ -1,6 +1,6 @@
 ## 必要なもの
 
-以下を `brew` でインストールしておいてください。Qni の DB として使います。
+PostgreSQL を `brew` でインストールしておいてください。Qni の DB として使います。
 
 - postgresql
 - libpq
